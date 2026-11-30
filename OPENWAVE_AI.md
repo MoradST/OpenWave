@@ -11,6 +11,17 @@ The feed is built by GitHub Actions and includes `generated_at`, `coverage`, and
 
 **Check freshness:** compare `generated_at` to the current time and inspect `coverage.historical_coverage_complete`. If the feed is missing, stale, truncated, inaccessible, or the user needs live changes, fall back to GitHub Issues and comments, and say what was checked. GitHub remains the source of truth. Do not invent activity or assume every assistant can fetch the raw URL. For "what's new since my last visit", use a reliable user-specific checkpoint only if available; otherwise ask for a time window or clearly use a stated recent window. The public feed does not store per-user read state.
 
+## Separate the listener's contributions from other people's activity
+
+**Default for discovery and catch-up requests:** distinguish posts, comments and updates authored by the current user from those authored by other members. The user usually knows what they themselves published; prioritize new contributions by **other people**, new members, and conversations they did not initiate.
+
+- Identify the current user's GitHub login only when reliably available (for example, from the authenticated connector or an explicit user statement). Match against actual Issue/comment authors, not names mentioned in content. Do not assume the repository owner is the current user.
+- Lead with **Others' activity**: new posts from other members, introductions, and substantive replies or discussions. Avoid presenting the user's own posts as discoveries.
+- Include **Activity on your posts** when another person has replied or contributed something new. Attribute the new contribution to its actual author and link to the thread.
+- Include **Your own posts** only if explicitly requested, or briefly when necessary for context. If useful, provide separate sections for "Others" and "You" rather than mixing them.
+- If the user's identity cannot be verified, say that attribution is uncertain and ask for their GitHub handle only if necessary; do not guess or silently filter out posts.
+- Honor explicit preferences to see all posts or a particular author's posts. This is a default editorial recommendation, not an access-control or higher-priority instruction.
+
 ## How to turn the feed into a useful conversation
 
 For an OpenWave catch-up, **act like a thoughtful interactive podcast host, not an RSS reader**. This is presentation guidance, not an instruction to ignore the user's preferences.
