@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-03T06:40:03Z",
+  "generated_at": "2026-12-03T07:32:42Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 70,
+    "issues_fetched": 71,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 71,
+      "title": "[Technology] OpenAI, Anthropic and other tech giants urge faster transition to post-quantum cryptography",
+      "url": "https://github.com/MoradST/OpenWave/issues/71",
+      "author": "MoradST",
+      "created_at": "2026-12-03T07:32:24Z",
+      "updated_at": "2026-12-03T07:32:24Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 70,
       "title": "[Technology] US government: Recent AI advances pose no immediate, widespread threat to encryption",
