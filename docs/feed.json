@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-03T09:49:44Z",
+  "generated_at": "2026-12-03T20:12:24Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 71,
+    "issues_fetched": 72,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 72,
+      "title": "[Technology] China proposes new rules to curb emotional dependence on humanoid robots",
+      "url": "https://github.com/MoradST/OpenWave/issues/72",
+      "author": "MoradST",
+      "created_at": "2026-12-03T20:12:04Z",
+      "updated_at": "2026-12-03T20:12:04Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 71,
       "title": "[Technology] OpenAI, Anthropic and other tech giants urge faster transition to post-quantum cryptography",
