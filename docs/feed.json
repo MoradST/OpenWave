@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-04T07:02:42Z",
+  "generated_at": "2026-12-04T11:25:19Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 73,
+    "issues_fetched": 74,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 74,
+      "title": "[Technology] Bill Gates to Congress: Reward hiring people, not replacing them",
+      "url": "https://github.com/MoradST/OpenWave/issues/74",
+      "author": "MoradST",
+      "created_at": "2026-12-04T11:25:03Z",
+      "updated_at": "2026-12-04T11:25:03Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 73,
       "title": "[Technology] YouTube beats traditional TV for the Oscars — even by offering less money",
