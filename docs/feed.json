@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-14T21:38:06Z",
+  "generated_at": "2026-12-15T06:55:54Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 79,
+    "issues_fetched": 80,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 80,
+      "title": "[Technology] Skydive של OpenAI – מצמצמים את הפער בין המחשבה למחשב",
+      "url": "https://github.com/MoradST/OpenWave/issues/80",
+      "author": "MoradST",
+      "created_at": "2026-12-15T06:55:36Z",
+      "updated_at": "2026-12-15T06:55:36Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 79,
       "title": "[Technology] In South Korea, you can call an AI agent without downloading an app",
