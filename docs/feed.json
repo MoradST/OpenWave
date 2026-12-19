@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-19T19:34:00Z",
+  "generated_at": "2026-12-19T19:39:44Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 86,
+    "issues_fetched": 87,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 87,
+      "title": "[Technology] Inside SpaceX’s Starship documentary series: Don't Panic",
+      "url": "https://github.com/MoradST/OpenWave/issues/87",
+      "author": "MoradST",
+      "created_at": "2026-12-19T19:39:24Z",
+      "updated_at": "2026-12-19T19:39:24Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 86,
       "title": "[Technology] GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time",
