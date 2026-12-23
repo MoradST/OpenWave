@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-23T01:44:44Z",
+  "generated_at": "2026-12-23T06:21:09Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 88,
+    "issues_fetched": 89,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 89,
+      "title": "[Technology] SpaceX makes history by recovering both stages of Starship",
+      "url": "https://github.com/MoradST/OpenWave/issues/89",
+      "author": "MoradST",
+      "created_at": "2026-12-23T06:20:49Z",
+      "updated_at": "2026-12-23T06:20:49Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 88,
       "title": "[Technology] OpenAI's 2026 Impact Report: 1.2 billion weekly active users",
