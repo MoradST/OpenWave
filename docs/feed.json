@@ -3,13 +3,24 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2026-12-31T00:48:29Z",
+  "generated_at": "2026-12-31T05:15:40Z",
   "coverage": {
     "issue_limit": 1000,
-    "issues_fetched": 92,
+    "issues_fetched": 93,
     "historical_coverage_complete": true
   },
   "posts": [
+    {
+      "id": 93,
+      "title": "[Technology] Microsoft AI CEO’s 15 (Gloomy ⛈️) Predictions for 2027",
+      "url": "https://github.com/MoradST/OpenWave/issues/93",
+      "author": "MoradST",
+      "created_at": "2026-12-31T05:15:16Z",
+      "updated_at": "2026-12-31T05:15:16Z",
+      "state": "open",
+      "comment_count": 0,
+      "category": "Technology"
+    },
     {
       "id": 92,
       "title": "[Jobs] AI 网关运维工程师 / 后端工程师（API 中转网关与垂类 Agent） at 灵鹿 Link | 全国全职远程 · China · Mandarin",
