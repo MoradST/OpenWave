@@ -3,7 +3,7 @@
   "repository": "MoradST/OpenWave",
   "assistant_guide_url": "https://github.com/MoradST/OpenWave/blob/main/OPENWAVE_AI.md",
   "assistant_guide_version": 1,
-  "generated_at": "2027-01-02T16:07:33Z",
+  "generated_at": "2027-01-02T16:55:04Z",
   "coverage": {
     "issue_limit": 1000,
     "issues_fetched": 95,
